@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: romantic-chitra-54acc760e5-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: romantic-chitra-54acc760e5
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
